@@ -1,0 +1,13 @@
+,data_type,missing_values,missing_percentage,unique_values
+objectid,int64,0,0.0,1499
+globalid,string,0,0.0,1499
+basin,str,0,0.0,1
+gauge,str,0,0.0,7
+water_level,float64,0,0.0,229
+rain_fall,float64,2,0.13,39
+CreationDate,"datetime64[us, UTC]",0,0.0,1499
+alertpull,float64,0,0.0,6
+minorpull,float64,0,0.0,6
+majorpull,float64,0,0.0,5
+data_source,str,0,0.0,2
+available_sources,str,0,0.0,4

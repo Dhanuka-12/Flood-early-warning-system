@@ -1,0 +1,8 @@
+station,expected_hours,observed_hours,missing_hours,multiple_record_hours,completeness_pct
+Deraniyagala,214,205,9,7,95.79
+Glencourse,214,213,1,5,99.53
+Hanwella,214,211,3,3,98.6
+Holombuwa,214,211,3,3,98.6
+Kithulgala,214,208,6,5,97.2
+Nagalagam Street,214,207,7,7,96.73
+Norwood,214,195,19,13,91.12

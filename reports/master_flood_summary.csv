@@ -1,0 +1,8 @@
+gauge,observations,min_water_level,max_water_level,mean_water_level,alert_exceedances,minor_exceedances,major_exceedances
+Deraniyagala,213,0.38,1.47,0.5072300469483567,0,0,0
+Glencourse,218,8.84,10.98,9.280963302752292,0,0,0
+Hanwella,214,0.64,2.2,0.9713084112149531,0,0,0
+Holombuwa,214,0.34,1.32,0.5002336448598133,0,0,0
+Kithulgala,213,1.1,2.05,1.5941314553990606,0,0,0
+Nagalagam Street,215,0.5,2.1,1.2188372093023256,0,0,0
+Norwood,213,0.66,1.36,0.7526760563380281,0,0,0
