@@ -1,0 +1,9 @@
+2026-12-31 19:14:21,307 | INFO | ==================================================
+2026-12-31 19:14:21,308 | INFO | Kelani data collection started
+2026-12-31 19:14:22,712 | INFO | Available Kelani records: 1175
+2026-12-31 19:14:24,922 | INFO | Batch 1: 1000 records downloaded
+2026-12-31 19:14:27,514 | INFO | Batch 2: 175 records downloaded
+2026-12-31 19:14:28,516 | INFO | Download validation passed.
+2026-12-31 19:14:28,529 | INFO | Snapshot saved: D:\Machine_Learning\Flood early warning system\data\raw\snapshots\kelani_20261231T134428516819Z.json
+2026-12-31 19:14:28,529 | INFO | Total records collected: 1175
+2026-12-31 19:14:28,529 | INFO | Data collection completed successfully
